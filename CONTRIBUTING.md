@@ -26,8 +26,12 @@ House style:
 
 - Lead each section with its point. Short sentences, plain words.
 - "Decision Trace" is always capitalised.
-- Behavry is "the system of record for autonomous agents". Do not call it an
-  AI security product, an AI SIEM, or a blocker.
+- Describe Behavry with its four steps: Observe, Govern, Prove, Grant. Scope
+  claims to "supported, configured execution paths"; never "every agent
+  action" or "every system". Do not call it an AI security product, an AI
+  SIEM, a blocker or a flight recorder.
+- Say "30-day evaluation", not "pilot". Never imply that an agent's authority
+  grows automatically: a person approves every grant.
 - No em dashes.
 
 ## The code
