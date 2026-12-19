@@ -11,10 +11,14 @@
 
 ---
 
-Behavry is the system of record for autonomous agents. It sits between an
-agent and every system it touches, binds each action to an identity, and
-reconstructs what happened into a signed **Decision Trace**. Because it is in
-the path, it can also permit, redact, hold or block an action against policy.
+Behavry: Observe, Govern, Prove, Grant. Behavry lets organizations give AI
+agents more responsibility, one evidence-backed step at a time. On supported,
+configured execution paths it sits inline between agents and the systems they
+use: it observes what the agents do, evaluates each action against policy
+bound to the agent's identity before it runs (allow, deny, redact, or hold for
+a person), records the outcome in a signed **Decision Trace** that anyone can
+verify, and widens an agent's authority only when its record supports it and a
+person approves.
 
 This repository shows what that looks like in real workflows. Every example
 is a complete, small agent that does a useful job, with the decisions that
@@ -52,7 +56,8 @@ The examples differ in what they automate. They share a few rules that make an
 agent's work something a client, an auditor or your own team can rely on:
 
 - **Every call goes through Behavry.** Model calls go through Behavry's model
-  proxy and tool calls through its MCP gateway, so the record has no gaps.
+  proxy and tool calls through its MCP gateway, so the whole run is on
+  governed paths and in the record.
 - **One label per run.** Each piece of work (an alert, a request, a ticket)
   carries a run label on every call, so it reads as one Decision Trace.
 - **The agent has its own identity,** in Behavry and in every system it uses,
